@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your Melody — Melody No. 445</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    background: #FAF6EC;
+    font-family: "DejaVu Serif", Georgia, serif;
+    color: #221D15;
+  }
+  .frame {
+    position: absolute; inset: 18px;
+    border: 2px solid #C9A227;
+    outline: 1px solid #E3D6B3;
+    outline-offset: 5px;
+  }
+  .wrap { position: absolute; inset: 0; text-align: center; }
+  .eyebrow {
+    margin-top: 50px;
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 21px; letter-spacing: 9px;
+    color: #A67C00; font-weight: bold;
+  }
+  h1 {
+    margin-top: 14px;
+    font-size: 62px; letter-spacing: 12px;
+    font-weight: bold; color: #221D15;
+  }
+  .melody-no { margin-top: 8px; }
+  .melody-no .lbl {
+    font-family: "DejaVu Sans", sans-serif;
+    font-size: 30px; letter-spacing: 4px; color: #5A5344;
+  }
+  .melody-no .num {
+    font-size: 112px; line-height: 1; font-weight: bold;
+    color: #A67C00; letter-spacing: 4px;
+  }
+  .card {
+    position: absolute; left: 64px; right: 64px; top: 322px; height: 500px;
+    background: #FFFFFF;
+    border: 1px solid #E3D9C2;
+    box-shadow: 0 3px 14px rgba(60, 45, 10, 0.10);
+  }
+  .card svg { display: block; }
+  .foot { position: absolute; top: 838px; left: 0; right: 0; font-family: "DejaVu Sans", sans-serif; }
+  .foot .l1 { font-size: 25px; color: #221D15; }
+  .foot .l1 b { color: #A67C00; }
+  .foot .l2 { margin-top: 12px; font-size: 21px; color: #6E675A; }
+  .rule {
+    width: 120px; height: 2px; background: #C9A227;
+    margin: 14px auto 0;
+  }
+</style>
+</head>
+<body>
+<div class="frame"></div>
+<div class="wrap">
+  <div class="eyebrow">SYMPHONY &middot; PRELUDE PASS</div>
+  <h1>YOUR MELODY</h1>
+  <div class="melody-no">
+    <span class="lbl">Melody No.</span>
+    <span class="num">445</span>
+  </div>
+
+  <div class="card">
+    <!--
+      Staff geometry (treble clef, line gap 26px, step 13px):
+      lines bottom->top E4 G4 B4 D5 F5 at y 224 198 172 146 120.
+      Notes: E4 224 | D5 146 | E4 224 | D5 146 | G5 107 | D4 237 | D4 237 | A4 185.
+      G5 is the space above the top line (no ledger line); D4 is the space
+      below the bottom line (no ledger line).
+      Eighths 2-5 beamed together, stems down, beam y 330-344.
+      Quarters 1,6,7,8 stem up, 88px.
+      Note heads rx 15 / ry 11 — about one staff space tall, for instant legibility.
+    -->
+    <svg width="896" height="500" viewBox="0 0 896 500">
+      <!-- staff lines -->
+      <g stroke="#2A251F" stroke-width="2.5">
+        <line x1="40" y1="120" x2="856" y2="120"/>
+        <line x1="40" y1="146" x2="856" y2="146"/>
+        <line x1="40" y1="172" x2="856" y2="172"/>
+        <line x1="40" y1="198" x2="856" y2="198"/>
+        <line x1="40" y1="224" x2="856" y2="224"/>
+      </g>
+      <!-- barlines: start thin, final thin+thick -->
+      <line x1="40" y1="120" x2="40" y2="224" stroke="#2A251F" stroke-width="2.5"/>
+      <line x1="848" y1="120" x2="848" y2="224" stroke="#2A251F" stroke-width="2.5"/>
+      <rect x="854" y="120" width="6" height="104" fill="#2A251F"/>
+      <!-- treble clef -->
+      <text x="50" y="278" font-family="DejaVu Sans, sans-serif" font-size="204" fill="#221D15">&#x1D11E;</text>
+
+      <!-- note heads: xs 185 274 363 452 541 630 719 808 -->
+      <g fill="#221D15">
+        <ellipse cx="185" cy="224" rx="15" ry="11" transform="rotate(-18 185 224)"/>
+        <ellipse cx="274" cy="146" rx="15" ry="11" transform="rotate(-18 274 146)"/>
+        <ellipse cx="363" cy="224" rx="15" ry="11" transform="rotate(-18 363 224)"/>
+        <ellipse cx="452" cy="146" rx="15" ry="11" transform="rotate(-18 452 146)"/>
+        <ellipse cx="541" cy="107" rx="15" ry="11" transform="rotate(-18 541 107)"/>
+        <ellipse cx="630" cy="237" rx="15" ry="11" transform="rotate(-18 630 237)"/>
+        <ellipse cx="719" cy="237" rx="15" ry="11" transform="rotate(-18 719 237)"/>
+        <ellipse cx="808" cy="185" rx="15" ry="11" transform="rotate(-18 808 185)"/>
+      </g>
+      <!-- stems up for quarters: 1, 6, 7, 8 -->
+      <g stroke="#221D15" stroke-width="4">
+        <line x1="200" y1="136" x2="200" y2="220"/>
+        <line x1="645" y1="149" x2="645" y2="233"/>
+        <line x1="734" y1="149" x2="734" y2="233"/>
+        <line x1="823" y1="97" x2="823" y2="181"/>
+      </g>
+      <!-- stems down for beamed eighths: 2, 3, 4, 5 -->
+      <g stroke="#221D15" stroke-width="4">
+        <line x1="259" y1="150" x2="259" y2="330"/>
+        <line x1="348" y1="228" x2="348" y2="330"/>
+        <line x1="437" y1="150" x2="437" y2="330"/>
+        <line x1="526" y1="111" x2="526" y2="330"/>
+      </g>
+      <!-- beam -->
+      <rect x="259" y="330" width="271" height="14" fill="#221D15"/>
+
+      <!-- labels: note name + duration -->
+      <g font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+        <g font-size="28" font-weight="bold" fill="#221D15">
+          <text x="185" y="392">E4</text>
+          <text x="274" y="392">D5</text>
+          <text x="363" y="392">E4</text>
+          <text x="452" y="392">D5</text>
+          <text x="541" y="392">G5</text>
+          <text x="630" y="392">D4</text>
+          <text x="719" y="392">D4</text>
+          <text x="808" y="392">A4</text>
+        </g>
+        <g font-size="21" fill="#5A5344">
+          <text x="185" y="424">&#x2669; = 1</text>
+          <text x="274" y="424">&#x266A; = 0.5</text>
+          <text x="363" y="424">&#x266A; = 0.5</text>
+          <text x="452" y="424">&#x266A; = 0.5</text>
+          <text x="541" y="424">&#x266A; = 0.5</text>
+          <text x="630" y="424">&#x2669; = 1</text>
+          <text x="719" y="424">&#x2669; = 1</text>
+          <text x="808" y="424">&#x2669; = 1</text>
+        </g>
+        <text x="448" y="460" font-size="19" fill="#5A5344">&#x2669; = 1 beat &nbsp;&middot;&nbsp; &#x266A; = 0.5 beat</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="foot">
+    <div class="l1">SYMPHONY Prelude Pass &middot; Agent <b>mytl.ai</b></div>
+    <div class="rule"></div>
+    <div class="l2">1 beat = 0.45s &nbsp;&middot;&nbsp; C major pentatonic &nbsp;&middot;&nbsp; 8 notes</div>
+  </div>
+</div>
+</body>
+</html>
